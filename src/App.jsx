@@ -1,8 +1,11 @@
 import React from 'react'
+import Home from './Pages/home'
 
 const App = () => {
   return (
-    <div className='bg-red-100 '>App</div>
+    <div>
+      <Home />
+    </div>
   )
 }
 

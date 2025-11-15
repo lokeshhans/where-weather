@@ -1,11 +1,12 @@
-import React from "react";
 import MainData from "../Components/MainData";
 import SideBar from "../Components/SideBar";
+import night from '../assets/night.avif'
 
-const home = () => {
+
+const Home = () => {
   return (
-    <div>
-      <div>
+    <div className="h-[99vh] w-screen  flex items-center justify-center " style={{backgroundImage:`linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(${night})`,backgroundSize:'cover',backgroundPosition:'center'}}>
+      <div className="h-[80%] w-[80%]  flex rounded-2xl overflow-hidden shadow-lg">
         <SideBar />
         <MainData />
       </div>
@@ -13,4 +14,4 @@ const home = () => {
   );
 };
 
-export default home;
+export default Home;

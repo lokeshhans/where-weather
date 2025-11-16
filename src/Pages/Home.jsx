@@ -1,4 +1,4 @@
-import MainData from "../Components/MainData";
+import MainData from "../Components/MainData/MainData";
 import SideBar from "../Components/SideBar";
 import night from '../assets/night.avif'
 
